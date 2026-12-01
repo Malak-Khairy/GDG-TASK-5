@@ -396,14 +396,14 @@ a {
     flex-direction: column;
     padding-top: 50px;
 }
-.r-con button{
+.r-con a:first-child{
     background-color: white;
     padding: 10px;
     color: #8053d6;
     border-radius: 24px;
     width: 170px;
-    height: 45px;
     border: none;
+    text-align: center;
     transition: all .4s ease-in-out;
 }
 .r-con button:hover{
